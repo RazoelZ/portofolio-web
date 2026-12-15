@@ -1,8 +1,18 @@
 export const experiencesData = [
   {
+    role: "Technology Analyst – OIDS",
+    company: "Deloitte Consulting Indonesia",
+    period: "Sep 2026 – Present",
+    bullets: [
+      "Manage PMO activities for a large-scale digital transformation program involving Indonesia's state-owned enterprises, including project tracking, timeline monitoring, deliverable management, and stakeholder coordination.",
+      "Prepare project reports, management presentations, meeting materials, action trackers, and project documentation to monitor progress, risks, issues, and key dependencies.",
+      "Develop consulting proposals and business development materials by conducting industry research, preparing presentations, and translating business needs into technology and digital transformation solutions.",
+    ],
+  },
+  {
     role: "IT Consultant",
     company: "Altha Dyanusa Consulting",
-    period: "Jan 2026 – Present",
+    period: "Jan 2026 – Aug 2026",
     bullets: [
       "Conducted IT process assessments across 39 COBIT processes and developed an IT Operating Model for PT Pelabuhan Indonesia (Pelindo), evaluating process maturity, identifying governance gaps, assessing control effectiveness, and defining governance relationships across business entities to support IT governance improvements.",
       "Developed and enhanced IT governance policies and Standard Operating Procedures (SOPs) as part of a consulting team for PT Multi Terminal Indonesia and Bank Jatim, aligning governance practices with regulatory requirements, industry standards, and organizational objectives.",
