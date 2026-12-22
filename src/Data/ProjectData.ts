@@ -1,62 +1,75 @@
 export const projectsData = [
   {
-    title: "IT Operating Model & Governance Assessment — Pelindo",
+    title: "Digital Transformation PMO — State-Owned Enterprise Ecosystem",
     description:
-      "Conducted IT process assessments across 39 COBIT processes and developed an IT Operating Model for PT Pelabuhan Indonesia (Pelindo), evaluating process maturity, identifying governance gaps, and assessing control effectiveness across business entities.",
+      "Supported PMO activities for a large-scale digital transformation initiative involving state-owned enterprises, including project tracking, timeline monitoring, deliverable management, stakeholder coordination, management reporting, and risk and issue tracking.",
+    stack: ["PMO", "Digital Transformation", "Deloitte Consulting Indonesia"],
+  },
+  {
+    title:
+      "IT Operating Model & Governance Assessment — Port & Logistics Industry",
+    description:
+      "Conducted IT process assessments across 39 COBIT processes and developed an IT Operating Model for a leading state-owned enterprise in the port and logistics industry, evaluating process maturity, identifying governance gaps, and assessing control effectiveness across business entities.",
     stack: ["COBIT", "IT Operating Model", "Altha Dyanusa Consulting"],
   },
   {
-    title: "IT Governance SOPs — PT Multi Terminal Indonesia & Bank Jatim",
+    title: "IT Governance SOPs — Port & Logistics and Banking Industries",
     description:
-      "Developed and enhanced IT governance policies and Standard Operating Procedures as part of a consulting team, aligning governance practices with regulatory requirements, industry standards, and organizational objectives.",
+      "Developed and enhanced IT governance policies and Standard Operating Procedures as part of a consulting team for clients in the port and logistics and banking industries, aligning governance practices with regulatory requirements, industry standards, and organizational objectives.",
     stack: ["IT Governance", "SOP Development", "Altha Dyanusa Consulting"],
   },
   {
-    title: "Enterprise Solution Design (TOGAF) — PT Pelabuhan Indonesia",
+    title: "Enterprise Solution Design (TOGAF) — Port & Logistics Industry",
     description:
-      "Supported enterprise solution design for PT Pelabuhan Indonesia (Persero) using the TOGAF framework by analyzing business requirements, assessing technology needs, and aligning proposed solutions with business objectives. This work contributed to improved system consistency and stronger alignment between business and technology.",
+      "Supported enterprise solution design for a leading state-owned enterprise in the port and logistics industry using the TOGAF framework by analyzing business requirements, assessing technology needs, and aligning proposed solutions with business objectives. This work contributed to a 15% improvement in system consistency.",
     stack: ["TOGAF", "Enterprise Architecture", "PwC Indonesia"],
   },
   {
-    title: "Salesforce CRM Transformation — Bank BRI",
+    title: "Salesforce CRM Transformation — Banking Industry",
     description:
-      "Contributed to a Salesforce CRM transformation project by analyzing client data, designing logical data models, and preparing technical deliverables to support business and system requirements. The project contributed to improved sales and marketing performance, with an estimated 4–5% increase in related revenue.",
+      "Contributed to a Salesforce CRM transformation project for a leading state-owned bank by analyzing client data, designing logical data models, and preparing technical deliverables to support business and system requirements. The project supported a 4–5% increase in sales and marketing revenue.",
     stack: ["Salesforce", "Data Modeling", "PwC Indonesia"],
   },
   {
-    title: "Project Coordination — Bank Indonesia Data Center",
+    title: "Data Center Project Coordination — Central Banking Sector",
     description:
-      "Coordinated project activities for the Bank Indonesia Data Center by managing vendor collaboration, project documentation, and delivery tracking. These efforts supported efficient project execution and contributed to achieving a 90% on-time delivery rate.",
+      "Coordinated a central banking data center project by managing vendor collaboration, project documentation, and delivery tracking, contributing to a 90% on-time project delivery rate.",
     stack: ["Vendor Management", "Project Coordination", "PwC Indonesia"],
   },
   {
-    title: "Digitalization of Fishing Vessel Licensing",
+    title: "Digitalization of Fishing Vessel Licensing — Public Sector",
     description:
-      "A production-ready licensing system for ship permits with document upload flow, data validation, tabular views, and PDF preview integration.",
+      "Developed front-end features for a government vessel licensing system, including document upload, data validation, tabular views, and PDF preview integration for digital licensing workflows.",
     stack: ["Next.js", "Tailwind", "React Query"],
   },
   {
-    title: "Haus! Company Profile",
+    title: "Corporate Website — Food & Beverage Industry",
     description:
-      "A clean and modern landing page showcasing Haus!’s brand identity with fully responsive components.",
+      "Developed a responsive corporate website showcasing a food and beverage company's brand identity and digital presence.",
     stack: ["React", "Tailwind"],
+  },
+  {
+    title: "Internal Ticket Management System — Food & Beverage Industry",
+    description:
+      "Developed and enhanced an internal ticket management system using Odoo to streamline issue tracking and support workflows for a food and beverage business.",
+    stack: ["Odoo", "Internal Tools", "Workflow Optimization"],
   },
   {
     title: "TrackMeals",
     description:
-      "An Android app to help users log meals, track nutrition, and monitor daily intake using cloud-backed services.",
+      "Developed a cloud-backed Android nutrition tracking application as a Bangkit Academy capstone project, supporting meal logging and daily intake monitoring. Served as Team Lead and Project Manager while contributing to backend services and cloud deployment.",
     stack: ["Kotlin", "Express.js", "GCP"],
   },
   {
-    title: "PBTI Company Profile",
+    title: "Organization Profile & Registration Platform — Association Sector",
     description:
-      "A sleek and modern profile website built to support national introduction and organizational registration flow.",
+      "Developed a responsive organizational profile website supporting national-level information sharing and registration workflows.",
     stack: ["React", "Tailwind", "React Query"],
   },
   {
-    title: "Desarmada",
+    title: "Vehicle Inventory Monitoring — Fleet Operations",
     description:
-      "A mobile app for vehicle inventory monitoring, providing real-time tracking and maintenance logs.",
+      "Developed a mobile application for vehicle inventory monitoring, supporting real-time tracking and maintenance logs.",
     stack: ["Flutter"],
   },
 ];
