@@ -64,7 +64,7 @@ const HeroComponent: React.FC = () => {
         <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start mb-6">
           {/* Download CV */}
           <a
-            href="https://drive.google.com/file/d/1ebqAw44iKqobdVQCDQrqy3zXwfVose_b/view?usp=drive_link"
+            href="https://drive.google.com/file/d/1LHgNIEeIhELcq-E0Qwir3DfEZgsArEYC/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="
